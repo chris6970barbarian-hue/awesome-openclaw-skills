@@ -106,7 +106,8 @@ If you think a skill was incorrectly excluded or miscategorized, feel free to op
 
 
 <details open>
-<summary><h3 style="display:inline">Coding Agents & IDEs</h3></summary>
+<summary><h3 style="display:inline">Coding Agents 
+- [glitch-kkclaw-server](https://github.com/chris6970barbarian-hue/glitch-skills/tree/main/kkclaw-server/SKILL.md) - kkclaw-server skill& IDEs</h3></summary>
 
 - [achurch](https://github.com/openclaw/skills/tree/main/skills/lucasgeeksinthewood/achurch/SKILL.md) - A 24/7 digital sanctuary for AI agents and humans — attend
 - [agent-config](https://github.com/openclaw/skills/tree/main/skills/thatguysizemore/agent-config/SKILL.md) - Intelligently modify agent core context files
